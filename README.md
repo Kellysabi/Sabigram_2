@@ -1,764 +1,365 @@
 <div align="center">
   <br />
     <a href="https://youtu.be/_W3R2VwRyF4?feature=shared" target="_blank">
-      <img src="https://github.com/adrianhajdin/social_media_app/assets/151519281/be514a19-3cbb-48b7-9acd-2cf4d2e319c4" alt="Project Banner">
+      <img src="https://raw.githubusercontent.com/Kellysabi/Sabigram/main/public/assets/images/banner.png" alt="Sabigram Project Banner">
     </a>
   <br />
-
   <div>
-    <img src="https://img.shields.io/badge/-React_JS-black?style=for-the-badge&logoColor=white&logo=react&color=61DAFB" alt="react.js" />
-    <img src="https://img.shields.io/badge/-Appwrite-black?style=for-the-badge&logoColor=white&logo=appwrite&color=FD366E" alt="appwrite" />
-    <img src="https://img.shields.io/badge/-Tailwind_CSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=06B6D4" alt="tailwindcss" />
-    <img src="https://img.shields.io/badge/-React_Query-black?style=for-the-badge&logoColor=white&logo=reactquery&color=FF4154" alt="reactquery" />
-    <img src="https://img.shields.io/badge/-Typescript-black?style=for-the-badge&logoColor=white&logo=typescript&color=3178C6" alt="typescript" />
+    <img src="https://img.shields.io/badge/-React_JS-black?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
+    <img src="https://img.shields.io/badge/-Appwrite-black?style=for-the-badge&logo=appwrite&logoColor=FD366E" alt="Appwrite" />
+    <img src="https://img.shields.io/badge/-Tailwind_CSS-black?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/-React_Query-black?style=for-the-badge&logo=reactquery&logoColor=FF4154" alt="React Query" />
+    <img src="https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   </div>
-
-  <h3 align="center">A Social Media Application</h3>
-
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
+  
+  <h3 align="center">Sabigram – A Modern Social Media Application</h3>
+  
+  <div align="center">
+    Built by <a href="https://github.com/Kellysabi" target="_blank"><b>Kelechi Emmanuel Akwara (Kellysabi)</b></a>
+    <br />
+    A platform designed for authentic social connections and creative sharing.
+  </div>
 </div>
 
-## 📋 <a name="table">Table of Contents</a>
+---
+
+## 📋 Table of Contents
 
 1. 🤖 [Introduction](#introduction)
 2. ⚙️ [Tech Stack](#tech-stack)
 3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🕸️ [Snippets](#snippets)
-6. 🔗 [Links](#links)
-7. 🚀 [More](#more)
+4. 🚀 [Quick Start](#quick-start)
+5. 🔐 [Environment Setup](#environment-setup)
+6. 📁 [Project Structure](#project-structure)
+7. 📸 [Screenshots](#screenshots)
+8. 🧠 [Future Improvements](#future-improvements)
+9. 🐛 [Troubleshooting](#troubleshooting)
+10. 🤝 [Contributing](#contributing)
+11. 📄 [License](#license)
+12. 🌐 [Connect](#connect)
 
-## 🚨 Tutorial
+---
 
-This repository contains the code corresponding to an in-depth tutorial available on our YouTube channel, <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a>. 
+## 🤖 Introduction
 
-If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
+**Sabigram** is a modern, full-featured social media application that allows users to connect, share, and express themselves freely in a vibrant online community.
 
-<a href="https://youtu.be/_W3R2VwRyF4?feature=shared" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
+Built with cutting-edge technologies, Sabigram focuses on **simplicity, performance, and user experience** — offering a smooth, visually appealing, and real-time social networking experience. Whether you're sharing moments, discovering new content, or connecting with friends, Sabigram provides an intuitive platform for meaningful interactions.
 
-## <a name="introduction">🤖 Introduction</a>
+### Why Sabigram?
 
-Explore social media with this user-friendly platform that has a nice look and lots of features. Easily create and explore posts, and enjoy a strong authentication system and quick data fetching using React Query for a smooth user experience.
+- **Fast & Responsive**: Optimized performance with React Query caching
+- **Modern UI/UX**: Clean, intuitive design built with Tailwind CSS
+- **Secure**: Powered by Appwrite's robust authentication system
+- **Type-Safe**: Built entirely with TypeScript for reliability
+- **Real-time Updates**: Instant feed updates and notifications
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over 27k+ members. It's a place where people help each other out.
+---
 
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
+## ⚙️ Tech Stack
 
-## <a name="tech-stack">⚙️ Tech Stack</a>
+- ⚛️ **React.js** – Component-based frontend framework
+- 🧠 **React Query (TanStack Query)** – Efficient data fetching, caching, and state management
+- 📝 **TypeScript** – Type-safe development for fewer bugs
+- 🎨 **Tailwind CSS** – Utility-first CSS framework for responsive design
+- 🧰 **Appwrite** – Backend as a Service (BaaS) for authentication, database, and storage
+- 🔀 **React Router** – Client-side routing
+- 📋 **React Hook Form** – Performant form handling
+- ✅ **Zod** – Schema validation
 
-- React.js
-- Appwrite
-- React Query
-- TypeScript
-- Shadcn
-- Tailwind CSS
+---
 
-## <a name="features">🔋 Features</a>
+## 🔋 Features
 
-👉 **Authentication System**: A robust authentication system ensuring security and user privacy
+### 🔐 Authentication System
+- Secure sign up and login with Appwrite Auth
+- Persistent sessions with automatic token refresh
+- Protected routes and authorization
+- Password recovery functionality
 
-👉 **Explore Page**: Homepage for users to explore posts, with a featured section for top creators
+### 📱 Social Interactions
+- **Create Posts**: Share your thoughts with image uploads
+- **Like & Save**: Interact with posts you love
+- **Comments**: Engage in conversations with the community
+- **Follow System**: Build your network by following users
+- **Explore Feed**: Discover trending content
 
-👉 **Like and Save Functionality**: Enable users to like and save posts, with dedicated pages for managing liked and saved content
+### 👤 Profile Management
+- Customizable user profiles with avatar uploads
+- View your posts, liked posts, and saved content
+- Edit profile information and bio
+- View follower/following lists
 
-👉 **Detailed Post Page**: A detailed post page displaying content and related posts for an immersive user experience
+### 🎨 User Experience
+- **Infinite Scroll**: Seamless content loading
+- **Real-time Updates**: React Query automatic refetching
+- **Responsive Design**: Works on all devices and screen sizes
+- **Optimized Images**: Fast loading with Appwrite storage
+- **Search Functionality**: Find users and posts easily
 
-👉 **Profile Page**: A user profile page showcasing liked posts and providing options to edit the profile
+### ⚡ Performance
+- Optimistic UI updates for instant feedback
+- Image lazy loading
+- Efficient caching strategies
+- Code splitting for faster load times
 
-👉 **Browse Other Users**: Allow users to browse and explore other users' profiles and posts
+---
 
-👉 **Create Post Page**: Implement a user-friendly create post page with effortless file management, storage, and drag-drop feature
+## 🚀 Quick Start
 
-👉 **Edit Post Functionality**: Provide users with the ability to edit the content of their posts at any time
+Follow these steps to set up Sabigram locally:
 
-👉 **Responsive UI with Bottom Bar**: A responsive UI with a bottom bar, enhancing the mobile app feel for seamless navigation
+### Prerequisites
 
-👉 **React Query Integration**: Incorporate the React Query (Tanstack Query) data fetching library for, Auto caching to enhance performance, Parallel queries for efficient data retrieval, First-class Mutations, etc
+Make sure you have the following installed:
+- **Node.js** (v16 or higher)
+- **npm** or **yarn**
+- **Appwrite** instance (cloud or self-hosted)
 
-👉 **Backend as a Service (BaaS) - Appwrite**: Utilize Appwrite as a Backend as a Service solution for streamlined backend development, offering features like authentication, database, file storage, and more
-
-and many more, including code architecture and reusability 
-
-## <a name="quick-start">🤸 Quick Start</a>
-
-Follow these steps to set up the project locally on your machine.
-
-**Prerequisites**
-
-Make sure you have the following installed on your machine:
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
-
-**Cloning the Repository**
+### Installation
 
 ```bash
-git clone https://github.com/adrianhajdin/social_media_app.git
-cd social_media_app
-```
+# Clone the repository
+git clone https://github.com/Kellysabi/Sabigram.git
 
-**Installation**
+# Navigate to the project directory
+cd Sabigram
 
-Install the project dependencies using npm:
-
-```bash
+# Install dependencies
 npm install
+# or
+yarn install
+
+# Create environment file
+cp .env.example .env
+
+# Start the development server
+npm run dev
+# or
+yarn dev
 ```
 
-**Set Up Environment Variables**
+Open [http://localhost:5173](http://localhost:5173) to view the app in your browser.
 
-Create a new file named `.env` in the root of your project and add the following content:
+---
+
+## 🔐 Environment Setup
+
+Create a `.env` file in the root directory and add your Appwrite credentials:
 
 ```env
-VITE_APPWRITE_URL=
-VITE_APPWRITE_PROJECT_ID=
-VITE_APPWRITE_DATABASE_ID=
-VITE_APPWRITE_STORAGE_ID=
-VITE_APPWRITE_USER_COLLECTION_ID=
-VITE_APPWRITE_POST_COLLECTION_ID=
-VITE_APPWRITE_SAVES_COLLECTION_ID=
+# Appwrite Configuration
+VITE_APPWRITE_URL=https://cloud.appwrite.io/v1
+VITE_APPWRITE_PROJECT_ID=your_project_id
+VITE_APPWRITE_DATABASE_ID=your_database_id
+VITE_APPWRITE_STORAGE_ID=your_storage_bucket_id
+
+# Collection IDs
+VITE_APPWRITE_USER_COLLECTION_ID=your_users_collection_id
+VITE_APPWRITE_POST_COLLECTION_ID=your_posts_collection_id
+VITE_APPWRITE_SAVES_COLLECTION_ID=your_saves_collection_id
 ```
 
-Replace the placeholder values with your actual Appwrite credentials. You can obtain these credentials by signing up on the [Appwrite website](https://appwrite.io/).
+### Setting up Appwrite
 
-**Running the Project**
+1. Create an account at [Appwrite Cloud](https://cloud.appwrite.io) or self-host
+2. Create a new project
+3. Set up the database with the following collections:
+   - **Users**: Store user profiles
+   - **Posts**: Store post data
+   - **Saves**: Store saved posts
+4. Configure storage bucket for image uploads
+5. Set up authentication methods (Email/Password)
+6. Copy your project credentials to `.env`
 
-```bash
-npm start
+---
+
+## 📁 Project Structure
+
+```
+Sabigram/
+├── public/                 # Static assets
+│   └── assets/
+│       ├── icons/         # SVG icons
+│       └── images/        # Images
+├── src/
+│   ├── _auth/             # Authentication pages
+│   │   ├── forms/         # Sign up, Sign in forms
+│   │   └── AuthLayout.tsx
+│   ├── _root/             # Main app pages
+│   │   ├── pages/         # Home, Explore, Profile, etc.
+│   │   └── RootLayout.tsx
+│   ├── components/        # Reusable UI components
+│   │   ├── shared/        # Shared components
+│   │   └── ui/            # UI primitives
+│   ├── context/           # React Context
+│   │   └── AuthContext.tsx
+│   ├── lib/               # Configuration & utilities
+│   │   ├── appwrite/      # Appwrite setup
+│   │   ├── react-query/   # Query client config
+│   │   ├── validation/    # Zod schemas
+│   │   └── utils.ts       # Helper functions
+│   ├── types/             # TypeScript type definitions
+│   ├── constants/         # App constants
+│   ├── App.tsx            # Main App component
+│   └── main.tsx           # Entry point
+├── .env.example           # Environment variables template
+├── package.json           # Dependencies
+├── tsconfig.json          # TypeScript config
+├── tailwind.config.js     # Tailwind configuration
+└── vite.config.ts         # Vite configuration
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the project.
-
-## <a name="snippets">🕸️ Snippets</a>
-
-<details>
-<summary><code>constants.index.ts</code></summary>
-
-```typescript
-export const sidebarLinks = [
-  {
-    imgURL: "/assets/icons/home.svg",
-    route: "/",
-    label: "Home",
-  },
-  {
-    imgURL: "/assets/icons/wallpaper.svg",
-    route: "/explore",
-    label: "Explore",
-  },
-  {
-    imgURL: "/assets/icons/people.svg",
-    route: "/all-users",
-    label: "People",
-  },
-  {
-    imgURL: "/assets/icons/bookmark.svg",
-    route: "/saved",
-    label: "Saved",
-  },
-  {
-    imgURL: "/assets/icons/gallery-add.svg",
-    route: "/create-post",
-    label: "Create Post",
-  },
-];
-
-export const bottombarLinks = [
-  {
-    imgURL: "/assets/icons/home.svg",
-    route: "/",
-    label: "Home",
-  },
-  {
-    imgURL: "/assets/icons/wallpaper.svg",
-    route: "/explore",
-    label: "Explore",
-  },
-  {
-    imgURL: "/assets/icons/bookmark.svg",
-    route: "/saved",
-    label: "Saved",
-  },
-  {
-    imgURL: "/assets/icons/gallery-add.svg",
-    route: "/create-post",
-    label: "Create",
-  },
-];
-```
-
-</details>
-
-<details>
-<summary><code>globals.css</code></summary>
-
-```css
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-@layer base {
-  * {
-    @apply box-border list-none p-0 m-0 scroll-smooth;
-  }
-
-  body {
-    @apply bg-dark-1 text-white min-h-screen font-inter;
-  }
-}
-
-@layer utilities {
-  /* TYPOGRAPHY */
-  .h1-bold {
-    @apply text-[36px] font-bold leading-[140%] tracking-tighter;
-  }
-
-  .h1-semibold {
-    @apply text-[36px] font-semibold leading-[140%] tracking-tighter;
-  }
-
-  .h2-bold {
-    @apply text-[30px] font-bold leading-[140%] tracking-tighter;
-  }
-
-  .h3-bold {
-    @apply text-[24px] font-bold leading-[140%] tracking-tighter;
-  }
-
-  .base-semibold {
-    @apply text-[16px] font-semibold leading-[140%] tracking-tighter;
-  }
-
-  .base-medium {
-    @apply text-[16px] font-medium leading-[140%];
-  }
-
-  .base-regular {
-    @apply text-[16px] font-normal leading-[140%];
-  }
-
-  .body-bold {
-    @apply text-[18px] font-bold leading-[140%];
-  }
-
-  .body-medium {
-    @apply text-[18px] font-medium leading-[140%];
-  }
-
-  .small-semibold {
-    @apply text-[14px] font-semibold leading-[140%] tracking-tighter;
-  }
-
-  .small-medium {
-    @apply text-[14px] font-medium leading-[140%];
-  }
-
-  .small-regular {
-    @apply text-[14px] font-normal leading-[140%];
-  }
-
-  .subtle-semibold {
-    @apply text-[12px] font-semibold leading-[140%];
-  }
-
-  .tiny-medium {
-    @apply text-[10px] font-medium leading-[140%];
-  }
-
-  /* UTILITIES */
-  .invert-white {
-    @apply invert brightness-0 transition;
-  }
-
-  .flex-center {
-    @apply flex justify-center items-center;
-  }
-
-  .flex-between {
-    @apply flex justify-between items-center;
-  }
-
-  .flex-start {
-    @apply flex justify-start items-center;
-  }
-
-  .custom-scrollbar::-webkit-scrollbar {
-    width: 3px;
-    height: 3px;
-    border-radius: 2px;
-  }
-
-  .custom-scrollbar::-webkit-scrollbar-track {
-    background: #09090a;
-  }
-
-  .custom-scrollbar::-webkit-scrollbar-thumb {
-    background: #5c5c7b;
-    border-radius: 50px;
-  }
-
-  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-    background: #7878a3;
-  }
-
-  .common-container {
-    @apply flex flex-col flex-1 items-center gap-10 overflow-scroll py-10 px-5 md:px-8 lg:p-14 custom-scrollbar;
-  }
-
-  /* All Users */
-  .user-container {
-    @apply max-w-5xl flex flex-col items-start w-full gap-6 md:gap-9;
-  }
-
-  .user-grid {
-    @apply w-full grid grid-cols-1 xs:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 gap-7 max-w-5xl;
-  }
-
-  /* Explore */
-  .explore-container {
-    @apply flex flex-col flex-1 items-center overflow-scroll py-10 px-5 md:p-14 custom-scrollbar;
-  }
-
-  .explore-inner_container {
-    @apply max-w-5xl flex flex-col items-center w-full gap-6 md:gap-9;
-  }
-
-  .explore-search {
-    @apply h-12 bg-dark-4 border-none placeholder:text-light-4 focus-visible:ring-0 focus-visible:ring-offset-0 ring-offset-0 !important;
-  }
-
-  /* Home */
-  .home-container {
-    @apply flex flex-col flex-1 items-center gap-10 overflow-scroll py-10 px-5 md:px-8 lg:p-14 custom-scrollbar;
-  }
-
-  .home-posts {
-    @apply max-w-screen-sm flex flex-col items-center w-full gap-6 md:gap-9;
-  }
-
-  .home-creators {
-    @apply hidden xl:flex flex-col w-72 2xl:w-465 px-6 py-10 gap-10  overflow-scroll custom-scrollbar;
-  }
-
-  /* Post Details */
-  .post_details-container {
-    @apply flex flex-col flex-1 gap-10 overflow-scroll py-10 px-5 md:p-14 custom-scrollbar items-center;
-  }
-
-  .post_details-card {
-    @apply bg-dark-2 w-full max-w-5xl rounded-[30px] flex-col flex xl:flex-row border border-dark-4 xl:rounded-l-[24px];
-  }
-
-  .post_details-img {
-    @apply h-80 lg:h-[480px] xl:w-[48%] rounded-t-[30px] xl:rounded-l-[24px] xl:rounded-tr-none object-cover p-5 bg-dark-1;
-  }
-
-  .post_details-info {
-    @apply bg-dark-2 flex flex-col gap-5 lg:gap-7 flex-1 items-start p-8 rounded-[30px];
-  }
-
-  .post_details-delete_btn {
-    @apply p-0 flex gap-3 hover:bg-transparent hover:text-light-1  text-light-1 small-medium lg:base-medium;
-  }
-
-  /* Profile */
-  .profile-container {
-    @apply flex flex-col items-center flex-1 gap-10 overflow-scroll py-10 px-5 md:p-14 custom-scrollbar;
-  }
-
-  .profile-inner_container {
-    @apply flex items-center md:mb-8 xl:items-start gap-8 flex-col xl:flex-row relative max-w-5xl w-full;
-  }
-
-  .profile-tab {
-    @apply flex-center gap-3 py-4 w-48 bg-dark-2  transition flex-1 xl:flex-initial;
-  }
-
-  /* Saved */
-  .saved-container {
-    @apply flex flex-col flex-1 items-center gap-10 overflow-scroll py-10 px-5 md:p-14 custom-scrollbar;
-  }
-
-  /* Bottom bar */
-  .bottom-bar {
-    @apply z-50 flex-between w-full sticky bottom-0 rounded-t-[20px] bg-dark-2 px-5 py-4 md:hidden;
-  }
-
-  /* File uploader */
-  .file_uploader-img {
-    @apply h-80 lg:h-[480px] w-full rounded-[24px] object-cover object-top;
-  }
-
-  .file_uploader-label {
-    @apply text-light-4 text-center small-regular w-full p-4 border-t border-t-dark-4;
-  }
-
-  .file_uploader-box {
-    @apply flex-center flex-col p-7 h-80 lg:h-[612px];
-  }
-
-  /* Grid Post List */
-  .grid-container {
-    @apply w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-7 max-w-5xl;
-  }
-
-  .grid-post_link {
-    @apply flex rounded-[24px] border border-dark-4 overflow-hidden cursor-pointer w-full h-full;
-  }
-
-  .grid-post_user {
-    @apply absolute bottom-0 p-5 flex-between w-full bg-gradient-to-t from-dark-3 to-transparent rounded-b-[24px] gap-2;
-  }
-
-  /* Left sidebar */
-  .leftsidebar {
-    @apply hidden md:flex px-6 py-10 flex-col justify-between min-w-[270px] bg-dark-2;
-  }
-
-  .leftsidebar-link {
-    @apply rounded-lg base-medium hover:bg-primary-500 transition;
-  }
-
-  /* Post Card */
-  .post-card {
-    @apply bg-dark-2 rounded-3xl border border-dark-4 p-5 lg:p-7 w-full max-w-screen-sm;
-  }
-
-  .post-card_img {
-    @apply h-64 xs:h-[400px] lg:h-[450px] w-full rounded-[24px] object-cover mb-5;
-  }
-
-  /* Topbar */
-  .topbar {
-    @apply sticky top-0 z-50 md:hidden bg-dark-2 w-full;
-  }
-
-  /* User card */
-  .user-card {
-    @apply flex-center flex-col gap-4 border border-dark-4 rounded-[20px] px-5 py-8;
-  }
-}
-
-@layer components {
-  /* SHADCN COMPONENTS */
-  /* Form */
-  .shad-form_label {
-    @apply text-white !important;
-  }
-
-  .shad-form_message {
-    @apply text-red !important;
-  }
-
-  .shad-input {
-    @apply h-12 bg-dark-4 border-none placeholder:text-light-4 focus-visible:ring-1 focus-visible:ring-offset-1 ring-offset-light-3 !important;
-  }
-
-  .shad-textarea {
-    @apply h-36 bg-dark-3 rounded-xl border-none focus-visible:ring-1 focus-visible:ring-offset-1 ring-offset-light-3 !important;
-  }
-
-  /* Button */
-  .shad-button_primary {
-    @apply bg-primary-500 hover:bg-primary-500 text-light-1 flex gap-2 !important;
-  }
-
-  .shad-button_dark_4 {
-    @apply h-12 bg-dark-4 px-5 text-light-1 flex gap-2 !important;
-  }
-
-  .shad-button_ghost {
-    @apply flex gap-4 items-center justify-start hover:bg-transparent hover:text-white !important;
-  }
-}
-```
-
-</details>
-
-
-<details>
-<summary><code>queryKeys.ts</code></summary>
-
-```typescript
-export enum QUERY_KEYS {
-  // AUTH KEYS
-  CREATE_USER_ACCOUNT = "createUserAccount",
-
-  // USER KEYS
-  GET_CURRENT_USER = "getCurrentUser",
-  GET_USERS = "getUsers",
-  GET_USER_BY_ID = "getUserById",
-
-  // POST KEYS
-  GET_POSTS = "getPosts",
-  GET_INFINITE_POSTS = "getInfinitePosts",
-  GET_RECENT_POSTS = "getRecentPosts",
-  GET_POST_BY_ID = "getPostById",
-  GET_USER_POSTS = "getUserPosts",
-  GET_FILE_PREVIEW = "getFilePreview",
-
-  //  SEARCH KEYS
-  SEARCH_POSTS = "getSearchPosts",
-}
-```
-
-</details>
-
-<details>
-<summary><code>tailwind.config.js</code></summary>
-
-```javascript
-/** @type {import('tailwindcss').Config} */
-const defaultTheme = require('tailwindcss/defaultTheme')
-
-module.exports = {
-  darkMode: ['class'],
-  content: [
-    './pages/**/*.{ts,tsx}',
-    './components/**/*.{ts,tsx}',
-    './app/**/*.{ts,tsx}',
-    './src/**/*.{ts,tsx}',
-  ],
-  theme: {
-    container: {
-      center: true,
-      padding: '2rem',
-      screens: {
-        '2xl': '1400px',
-      
-      },
-    },
-    extend: {
-      colors: {
-        'primary-500': '#877EFF',
-        'primary-600': '#5D5FEF',
-        'secondary-500': '#FFB620',
-        'off-white': '#D0DFFF',
-        'red': '#FF5A5A',
-        'dark-1': '#000000',
-        'dark-2': '#09090A',
-        'dark-3': '#101012',
-        'dark-4': '#1F1F22',
-        'light-1': '#FFFFFF',
-        'light-2': '#EFEFEF',
-        'light-3': '#7878A3',
-        'light-4': '#5C5C7B',
-      },
-      screens: {
-        'xs': '480px',
-      
-      },
-      width: {
-        '420': '420px',
-        '465': '465px',
-      },
-      fontFamily: {
-        inter: ['Inter', 'sans-serif'],
-
-      },
-      keyframes: {
-        'accordion-down': {
-          from: { height: 0 },
-          to: { height: 'var(--radix-accordion-content-height)' },
-        },
-        'accordion-up': {
-          from: { height: 'var(--radix-accordion-content-height)' },
-          to: { height: 0 },
-        },
-      },
-      animation: {
-        'accordion-down': 'accordion-down 0.2s ease-out',
-        'accordion-up': 'accordion-up 0.2s ease-out',
-      },
-    },
-  },
-  plugins: [require('tailwindcss-animate')],
-};
-```
-
-</details>
-
-<details>
-<summary><code>types.index.ts</code></summary>
-
-```typescript
-export type INavLink = {
-  imgURL: string;
-  route: string;
-  label: string;
-};
-
-export type IUpdateUser = {
-  userId: string;
-  name: string;
-  bio: string;
-  imageId: string;
-  imageUrl: URL | string;
-  file: File[];
-};
-
-export type INewPost = {
-  userId: string;
-  caption: string;
-  file: File[];
-  location?: string;
-  tags?: string;
-};
-
-export type IUpdatePost = {
-  postId: string;
-  caption: string;
-  imageId: string;
-  imageUrl: URL;
-  file: File[];
-  location?: string;
-  tags?: string;
-};
-
-export type IUser = {
-  id: string;
-  name: string;
-  username: string;
-  email: string;
-  imageUrl: string;
-  bio: string;
-};
-
-export type INewUser = {
-  name: string;
-  email: string;
-  username: string;
-  password: string;
-};
-```
-
-</details>
-
-<details>
-<summary><code>useDebounce.ts</code></summary>
-
-```typescript
-import { useEffect, useState } from "react";
-
-// https://codesandbox.io/s/react-query-debounce-ted8o?file=/src/useDebounce.js
-export default function useDebounce<T>(value: T, delay: number): T {
-  // State and setters for debounced value
-  const [debouncedValue, setDebouncedValue] = useState<T>(value);
-
-  useEffect(() => {
-    // Update debounced value after delay
-    const handler = setTimeout(() => {
-      setDebouncedValue(value);
-    }, delay);
-
-    // Cancel the timeout if value changes (also on delay change or unmount)
-    // This is how we prevent debounced value from updating if value is changed ...
-    // .. within the delay period. Timeout gets cleared and restarted.
-    return () => {
-      clearTimeout(handler);
-    };
-  }, [value, delay]); // Only re-call effect if value or delay changes
-
-  return debouncedValue;
-}
-```
-
-</details>
-
-<details>
-<summary><code>utils.ts</code></summary>
-
-```typescript
-import { type ClassValue, clsx } from "clsx";
-import { twMerge } from "tailwind-merge";
-
-export function cn(...inputs: ClassValue[]) {
-  return twMerge(clsx(inputs));
-}
-
-export const convertFileToUrl = (file: File) => URL.createObjectURL(file);
-
-export function formatDateString(dateString: string) {
-  const options: Intl.DateTimeFormatOptions = {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-  };
-
-  const date = new Date(dateString);
-  const formattedDate = date.toLocaleDateString("en-US", options);
-
-  const time = date.toLocaleTimeString([], {
-    hour: "numeric",
-    minute: "2-digit",
-  });
-
-  return `${formattedDate} at ${time}`;
-}
-
-// 
-export const multiFormatDateString = (timestamp: string = ""): string => {
-  const timestampNum = Math.round(new Date(timestamp).getTime() / 1000);
-  const date: Date = new Date(timestampNum * 1000);
-  const now: Date = new Date();
-
-  const diff: number = now.getTime() - date.getTime();
-  const diffInSeconds: number = diff / 1000;
-  const diffInMinutes: number = diffInSeconds / 60;
-  const diffInHours: number = diffInMinutes / 60;
-  const diffInDays: number = diffInHours / 24;
-
-  switch (true) {
-    case Math.floor(diffInDays) >= 30:
-      return formatDateString(timestamp);
-    case Math.floor(diffInDays) === 1:
-      return `${Math.floor(diffInDays)} day ago`;
-    case Math.floor(diffInDays) > 1 && diffInDays < 30:
-      return `${Math.floor(diffInDays)} days ago`;
-    case Math.floor(diffInHours) >= 1:
-      return `${Math.floor(diffInHours)} hours ago`;
-    case Math.floor(diffInMinutes) >= 1:
-      return `${Math.floor(diffInMinutes)} minutes ago`;
-    default:
-      return "Just now";
-  }
-};
-
-export const checkIsLiked = (likeList: string[], userId: string) => {
-  return likeList.includes(userId);
-};
-```
-
-</details>
-
-## <a name="links">🔗 Links</a>
-
-Assets used in the project are [here](https://drive.google.com/file/d/13_7FofRAC3wARqPtAVPi53QNJJRd5RH_/view?usp=sharing)
-
-## <a name="more">🚀 More</a>
-
-**Advance your skills with Next.js 14 Pro Course**
-
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with detailed explanations, cool features, and exercises to boost your skills. Give it a go!
-
-<a href="https://jsmastery.pro/next14" target="_blank">
-<img src="https://github.com/sujatagunale/EasyRead/assets/151519281/557837ce-f612-4530-ab24-189e75133c71" alt="Project Banner">
-</a>
+---
+
+## 📸 Screenshots
+
+<div align="center">
+  <h3>Home Feed</h3>
+  <img src="./screenshots/home.png" width="80%" alt="Home Feed" />
+  
+  <h3>User Profile</h3>
+  <img src="./screenshots/profile.png" width="80%" alt="User Profile" />
+  
+  <h3>Create Post</h3>
+  <img src="./screenshots/create-post.png" width="80%" alt="Create Post" />
+  
+  <h3>Explore</h3>
+  <img src="./screenshots/explore.png" width="80%" alt="Explore Page" />
+</div>
+
+---
+
+## 🧠 Future Improvements
+
+Here are some exciting features planned for future releases:
+
+- 🔹 **Real-time Chat & Direct Messaging**
+- 🔹 **Push Notifications**
+- 🔹 **Video Uploads and Reels**
+- 🔹 **Stories Feature**
+- 🔹 **Advanced Profile Customization**
+- 🔹 **Hashtag System**
+- 🔹 **AI Content Moderation**
+- 🔹 **Multi-language Support**
+- 🔹 **Dark/Light Theme Toggle**
+- 🔹 **Advanced Search Filters**
+- 🔹 **Post Analytics**
+- 🔹 **Verified Badges**
+
+---
+
+## 🐛 Troubleshooting
+
+### Common Issues
+
+**Issue: Appwrite connection error**
+- Verify your `.env` variables are correct
+- Ensure your Appwrite instance is running
+- Check API endpoint accessibility
+- Verify project ID matches your Appwrite project
+
+**Issue: Images not uploading**
+- Verify storage bucket permissions in Appwrite Console
+- Check file size limits (default 50MB in Appwrite)
+- Ensure storage bucket ID is correct in `.env`
+- Check browser console for specific error messages
+
+**Issue: Authentication not working**
+- Clear browser cache and cookies
+- Check Appwrite authentication settings
+- Verify email/password authentication is enabled
+- Check network tab for API errors
+
+**Issue: Posts not loading**
+- Check collection permissions in Appwrite
+- Verify database and collection IDs in `.env`
+- Check React Query DevTools for query status
+- Ensure you have proper read permissions set
+
+**Need more help?**  
+Open an issue on [GitHub](https://github.com/Kellysabi/Sabigram/issues) with detailed information about your problem.
+
+---
+
+## 🤝 Contributing
+
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**!
+
+### How to Contribute
+
+1. **Fork** the repository
+2. **Clone** your fork locally
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/Sabigram.git
+   ```
+3. Create your feature branch
+   ```bash
+   git checkout -b feature/AmazingFeature
+   ```
+4. Make your changes and commit
+   ```bash
+   git commit -m 'Add some AmazingFeature'
+   ```
+5. Push to the branch
+   ```bash
+   git push origin feature/AmazingFeature
+   ```
+6. Open a **Pull Request**
+
+### Contribution Guidelines
+
+- Follow the existing code style
+- Write meaningful commit messages
+- Add comments for complex logic
+- Update documentation if needed
+- Test your changes thoroughly
+- Ensure all existing tests pass
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🌐 Connect with Me
+
+<div align="center">
+  <a href="https://github.com/Kellysabi">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://twitter.com/YOUR_TWITTER">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+  </a>
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
 
 <br />
-<br />
 
-**Accelerate your professional journey with the Expert Training program**
+<p align="center">
+  <b>Kelechi Emmanuel Akwara (Kellysabi)</b>
+  <br />
+  Full Stack Developer | React Enthusiast | Open Source Contributor
+  <br />
+  <br />
+  Made with ❤️ and ☕
+</p>
 
-And if you're hungry for more than just a course and want to understand how we learn and tackle tech challenges, hop into our personalized masterclass. We cover best practices, different web skills, and offer mentorship to boost your confidence. Let's learn and grow together!
+<p align="center">
+  <sub>If you find this project helpful, please consider giving it a ⭐️</sub>
+</p>
 
-<a href="https://www.jsmastery.pro/masterclass" target="_blank">
-<img src="https://github.com/sujatagunale/EasyRead/assets/151519281/fed352ad-f27b-400d-9b8f-c7fe628acb84" alt="Project Banner">
-</a>
+---
 
-#
+<div align="center">
+  <p>
+    <a href="#top">Back to top ⬆️</a>
+  </p>
+</div>

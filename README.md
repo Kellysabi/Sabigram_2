@@ -1,7 +1,7 @@
 <div align="center">
   <br />
-    <a href="https://youtu.be/_W3R2VwRyF4?feature=shared" target="_blank">
-      <img src="https://raw.githubusercontent.com/Kellysabi/Sabigram/main/public/assets/images/banner.png" alt="Sabigram Project Banner">
+    
+      <img src="https://github.com/Kellysabi/Sabigram/assets/banner-image.png" alt="Sabigram Project Banner">
     </a>
   <br />
   <div>

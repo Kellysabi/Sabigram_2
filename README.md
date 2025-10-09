@@ -1,7 +1,7 @@
 <div align="center">
   <br />
     
- <img src="https://github.com/Kellysabi/Sabigram_2/assets/banner-image.png" alt="Sabigram Project Banner">
+ <img src="https://github.com/adrianhajdin/social_media_app/assets/151519281/be514a19-3cbb-48b7-9acd-2cf4d2e319c4" alt="Sabigram Project Banner">
   <br />
   <div>
     <img src="https://img.shields.io/badge/-React_JS-black?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
